@@ -1,0 +1,5 @@
+package com.jdc.balance.core.payload.param;
+
+public class TransactionParam {
+
+}

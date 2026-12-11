@@ -1,0 +1,3 @@
+com\jdc\balance\core\exception\BalanceValidationException.class
+com\jdc\balance\core\exception\BalanceBaseException.class
+com\jdc\balance\core\exception\BalanceBusinessException.class
